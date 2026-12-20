@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://mentorai.top/?practice=daily">每日 15 题 →</a></strong>　·　<a href="https://mentorai.top/chapters/">章节练习</a>　·　<a href="https://mentorai.top/calculation">计算专项</a>　·　<a href="https://mentorai.top/">首页</a>
+  <strong><a href="https://mentorai.top/?practice=daily">每日 15 题 →</a></strong>　·　<a href="https://mentorai.top/chapters/">章节练习</a> · <a href="https://mentorai.top/calculation">计算专项</a> · <a href="https://mentorai.top/">首页</a>
 </p>
 
 **Linear 软考** 是为软考高级「系统架构设计师」考生做的免费练习网站。免登录，无广告。按教材小节刷题，提交后看解析。碰到计算题，改个参数就能看到结果。
