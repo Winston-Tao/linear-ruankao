@@ -15,6 +15,7 @@
 | --- | --- |
 | `assets/linear-ruankao.png` | 可点击的品牌横幅，指向每日练习 |
 | `assets/pipeline.png` | 流水线的参数输入和示例结果 |
+| `assets/linear-programming.png` | 深色模式下的可行域、顶点与目标值 |
 | `assets/chapter-practice.png` | 章节小节列表 |
 | `assets/case-practice.png` | 交卷前的漏答提示 |
 
